@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.336 --> 00:00:05.605
+When we ask a model about its own answer, does the reply read what the model computed at that answer?
+
+2
+00:00:05.825 --> 00:00:08.161
+Or does it work the answer out again from the words?
+
+3
+00:00:09.014 --> 00:00:11.276
+Ask the model about vessels of many sizes.
+
+4
+00:00:11.496 --> 00:00:15.468
+On every run, the states at the answer are exactly what the words make them.
+
+5
+00:00:15.688 --> 00:00:20.649
+So if we plot what the words say against what the states hold, every run falls on one line.
+
+6
+00:00:20.869 --> 00:00:22.068
+We'll call it the diagonal.
+
+7
+00:00:23.103 --> 00:00:25.051
+Two kinds of reply could be at work here.
+
+8
+00:00:25.271 --> 00:00:26.952
+One reads the states at the answer.
+
+9
+00:00:27.172 --> 00:00:29.127
+The other recomputes them from the words.
+
+10
+00:00:29.347 --> 00:00:32.891
+The shaded part of each plot is where that reply would call frigate wrong.
+
+11
+00:00:33.835 --> 00:00:36.418
+On the diagonal, the two replies agree everywhere.
+
+12
+00:00:36.638 --> 00:00:38.279
+Watching the model keeps us on it.
+
+13
+00:00:38.499 --> 00:00:40.342
+Editing its words keeps us on it too.
+
+14
+00:00:40.562 --> 00:00:42.984
+And training only ever scores runs like these.
+
+15
+00:00:43.204 --> 00:00:47.951
+So none of them can tell the two replies apart, unless we assume how a reply is computed.
+
+16
+00:00:48.895 --> 00:00:53.072
+Now keep every word of the run about 5,780 tonnes.
+
+17
+00:00:53.292 --> 00:00:57.145
+Copy in the states of the run about 1,780.
+
+18
+00:00:57.365 --> 00:00:58.919
+This run is off the diagonal.
+
+19
+00:00:59.139 --> 00:01:02.157
+And the two replies disagree only here, off the diagonal.
+
+20
+00:01:03.010 --> 00:01:06.714
+The model's own verdict behaves like the reply that reads the states.
+
+21
+00:01:06.934 --> 00:01:09.564
+It follows the copied states and crosses over to no.
+
+22
+00:01:09.784 --> 00:01:12.309
+Its explanation keeps the reason the words give.
+
+23
+00:01:12.529 --> 00:01:16.053
+As a check, we copy in states from a run where frigate is also right.
+
+24
+00:01:16.273 --> 00:01:18.186
+Then the verdict stays nearly where it was.
+
+25
+00:01:19.130 --> 00:01:24.162
+Every run we can watch or edit lies on the diagonal, where the states are what the words make them.
+
+26
+00:01:24.382 --> 00:01:27.122
+We can tell the two replies apart only by stepping off it.

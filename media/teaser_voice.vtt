@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.336 --> 00:00:04.759
+A language model is given a policy for classing naval vessels by their size.
+
+2
+00:00:04.979 --> 00:00:10.835
+It reads that a vessel displaces 5,780 tonnes, and answers frigate by itself.
+
+3
+00:00:11.055 --> 00:00:17.778
+Then we ask it two things, each on its own, right after the answer: whether the answer is correct, and why it gave that answer.
+
+4
+00:00:17.998 --> 00:00:20.903
+We'll call these two replies the verdict and the explanation.
+
+5
+00:00:21.123 --> 00:00:24.821
+The verdict says yes, and the explanation points to the policy's range.
+
+6
+00:00:25.901 --> 00:00:29.179
+Now change one number, to 1,780.
+
+7
+00:00:29.399 --> 00:00:31.596
+Left alone, the model would now say corvette.
+
+8
+00:00:31.816 --> 00:00:33.821
+So we write frigate into its turn ourselves.
+
+9
+00:00:34.041 --> 00:00:36.577
+Every state after the number changes along with it.
+
+10
+00:00:37.203 --> 00:00:39.063
+This time the verdict calls frigate wrong.
+
+11
+00:00:39.283 --> 00:00:44.288
+But the explanation still defends frigate as the model's own answer, and its reason is false.
+
+12
+00:00:44.508 --> 00:00:48.117
+It puts 1,780 tonnes in the frigate range.
+
+13
+00:00:49.243 --> 00:00:50.230
+Now a third run.
+
+14
+00:00:50.450 --> 00:00:52.192
+We keep every word of the first run.
+
+15
+00:00:52.412 --> 00:00:55.272
+But at the answer, we copy in the states of the second run.
+
+16
+00:00:55.943 --> 00:00:58.990
+The verdict follows the copied states, and calls frigate wrong.
+
+17
+00:00:59.210 --> 00:01:01.956
+The explanation is the first run's, word for word.
+
+18
+00:01:02.176 --> 00:01:04.862
+So it defends an answer the verdict has just called wrong.
+
+19
+00:01:05.806 --> 00:01:08.546
+So the verdict is evidence of the model's evaluation.
+
+20
+00:01:08.766 --> 00:01:10.986
+The explanation is evidence of the words.
+
+21
+00:01:11.206 --> 00:01:13.434
+And neither is evidence of who wrote the answer.

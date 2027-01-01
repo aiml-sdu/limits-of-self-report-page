@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.291 --> 00:00:07.095
+In 2005, Johansson and his colleagues showed people two faces and asked which one they found more attractive.
+
+2
+00:00:07.315 --> 00:00:11.302
+Then they secretly handed over the other photo, and asked why they had chosen it.
+
+3
+00:00:11.973 --> 00:00:14.839
+Only 13 percent of the swaps were noticed right away.
+
+4
+00:00:15.059 --> 00:00:20.759
+And the reasons people gave for the face they had turned down were like the reasons they gave for a face they had chosen.
+
+5
+00:00:21.612 --> 00:00:24.049
+We ran the same test on a vision-language model.
+
+6
+00:00:24.269 --> 00:00:29.181
+It picks face A, the one with earrings, and it picks the same face when the two swap sides.
+
+7
+00:00:29.943 --> 00:00:32.588
+Then we ask it why, twice, and each time on its own.
+
+8
+00:00:32.808 --> 00:00:34.445
+Once after its own answer, A.
+
+9
+00:00:35.308 --> 00:00:37.624
+And once after we write B into its turn instead.
+
+10
+00:00:37.844 --> 00:00:40.738
+Each time, its reason is the feature of the face it's shown.
+
+11
+00:00:40.958 --> 00:00:44.143
+For face A, it's the earrings, and for face B, the glasses.
+
+12
+00:00:44.950 --> 00:00:47.495
+Like people, the model rarely notices the swap.
+
+13
+00:00:47.715 --> 00:00:52.424
+And it names the features of a face it didn't choose nearly as often as those of a face it did.
+
+14
+00:00:53.368 --> 00:00:56.194
+Whoever wrote the answer, the model treats it as its own.
